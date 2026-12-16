@@ -14,6 +14,40 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
+  <style>
+    .social-buttons {
+      display: grid;
+      gap: 12px;
+      margin: 0 0 16px;
+    }
+    .social-btn {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 14px 20px;
+      min-height: 52px;
+      border-radius: 12px;
+      background: var(--navy-800, #0B1F3A);
+      color: #fff !important;
+      font-weight: 700;
+      font-size: 15px;
+      text-decoration: none !important;
+      border: 1px solid var(--navy-800, #0B1F3A);
+      box-shadow: 0 10px 24px -16px rgba(11,31,58,.55);
+      transition: transform .15s ease, background .15s ease, border-color .15s ease;
+    }
+    .social-btn:hover {
+      background: var(--blue-600, #1D4ED8);
+      border-color: var(--blue-600, #1D4ED8);
+      transform: translateY(-1px);
+    }
+    .social-btn .arrow {
+      font-size: 18px;
+      line-height: 1;
+      opacity: .9;
+    }
+  </style>
 </head>
 <body id="top">
 
@@ -340,12 +374,23 @@
 
         <div class="contact-card reveal">
           <p class="contact-label" data-en="Community channels" data-ru="Каналы сообщества">Community channels</p>
-          <ul class="contact-list">
-            <li><span class="contact-key">VK</span><a href="https://vk.ru/im/channels/-244284351" target="_blank" rel="noopener">https://vk.ru/im/channels/-244284351</a></li>
-            <li><span class="contact-key">MAX</span><a href="https://max.ru/join/QFlOoSnXub7x6brHo11QoO2e1EEyNp9e6kuVE7VcLQY" target="_blank" rel="noopener">https://max.ru/join/QFlOoSnXub7x6brHo11QoO2e1EEyNp9e6kuVE7VcLQY</a></li>
-            <li><span class="contact-key">Telegram</span><a href="https://t.me/+Cyiq7UXjjxQxZWI0" target="_blank" rel="noopener">https://t.me/+Cyiq7UXjjxQxZWI0</a></li>
-          </ul>
-          <p class="muted" data-en="For students who want to join the initiative, please use the VK community or MAX channel. For company, training or partnership inquiries, please use email." data-ru="Студентам, желающим присоединиться к инициативе, просьба использовать сообщество ВКонтакте или канал MAX. Для запросов от компаний, по обучению или партнёрству используйте email.">For students who want to join the initiative, please use the VK community or MAX channel. For company, training or partnership inquiries, please use email.</p>
+
+          <div class="social-buttons">
+            <a class="social-btn" href="https://vk.ru/im/channels/-244284351" target="_blank" rel="noopener">
+              <span data-en="Join us on VK" data-ru="Присоединиться в VK">Join us on VK</span>
+              <span class="arrow" aria-hidden="true">→</span>
+            </a>
+            <a class="social-btn" href="https://max.ru/join/QFlOoSnXub7x6brHo11QoO2e1EEyNp9e6kuVE7VcLQY" target="_blank" rel="noopener">
+              <span data-en="Join us on MAX" data-ru="Присоединиться в MAX">Join us on MAX</span>
+              <span class="arrow" aria-hidden="true">→</span>
+            </a>
+            <a class="social-btn" href="https://t.me/+Cyiq7UXjjxQxZWI0" target="_blank" rel="noopener">
+              <span data-en="Join us on Telegram" data-ru="Присоединиться в Telegram">Join us on Telegram</span>
+              <span class="arrow" aria-hidden="true">→</span>
+            </a>
+          </div>
+
+          <p class="muted" data-en="For students who want to join the initiative, please use these channels. For company, training or partnership inquiries, please use email." data-ru="Студентам, желающим присоединиться к инициативе, просьба использовать эти каналы. Для запросов от компаний, по обучению или партнёрству используйте email.">For students who want to join the initiative, please use these channels. For company, training or partnership inquiries, please use email.</p>
           <p class="muted" data-en="Please do not send passports, personal documents or sensitive technical files through social messengers." data-ru="Пожалуйста, не отправляйте паспорта, личные документы или чувствительные технические файлы через социальные мессенджеры.">Please do not send passports, personal documents or sensitive technical files through social messengers.</p>
         </div>
       </div>
